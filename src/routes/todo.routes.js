@@ -61,8 +61,13 @@ router.use(protect);
  *                 example: "2026-11-20"
  *               category_id:
  *                 type: string
- *                 nullable: true
- *                 description: ID kategori (opsional). Kosongkan jika Todo tidak menggunakan kategori.
+ *                 description: ID kategori (opsional). Tidak perlu dikirim jika Todo tidak menggunakan kategori.
+ *             example:
+ *               title: Belajar Node.js
+ *               description: Mempelajari Express dan MongoDB
+ *               status: pending
+ *               priority: high
+ *               due_date: "2026-11-20"
  *     responses:
  *       201:
  *         description: Todo berhasil dibuat
