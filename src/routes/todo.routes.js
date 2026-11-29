@@ -227,7 +227,7 @@ router.get(
  *                 example: "2026-11-25"
  *               category_id:
  *                 type: string
- *                 example: "507f1f77bcf86cd799439011"
+ *                 description: ID kategori baru (opsional). Tidak perlu dikirim jika kategori tidak ingin diubah.
  *     responses:
  *       200:
  *         description: Todo berhasil diperbarui
